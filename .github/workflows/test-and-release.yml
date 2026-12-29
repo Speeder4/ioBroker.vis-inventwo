@@ -54,3 +54,10 @@ jobs:
         with:
           node-version: '24.x'
           github-token: ${{ secrets.GITHUB_TOKEN }}
+
+  skip-ci:
+    if: contains(github.event.head_commit.message, '[skip ci]')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Skip build
+        run: echo "Build skipped!"

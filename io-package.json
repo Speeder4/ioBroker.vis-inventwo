@@ -142,6 +142,7 @@
     "loglevel": "info",
     "restartAdapters": [
       "vis",
+      "vis-2",
       "web"
     ],
     "adminUI": {

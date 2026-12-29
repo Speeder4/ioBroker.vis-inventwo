@@ -5,6 +5,7 @@ node_modules
 nbproject
 .vs
 .eslintrc.json
+.commitinfo
 
 # npm package files
 iobroker.*.tgz
